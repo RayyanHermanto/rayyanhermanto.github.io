@@ -1965,3 +1965,13 @@ textarea.form-input::-webkit-resizer { display: none; }
 
   .timeline-text { max-width: 700px; }
 }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 20px 0 30px; }
+.stats li { border: 1px solid var(--jet); border-radius: 14px; padding: 14px; text-align: center; }
+.stats strong { display: block; color: var(--orange-yellow-crayola); font-size: var(--fs-1); }
+.stats span, .stack-label { color: var(--light-gray-70); font-size: var(--fs-6); }
+.stack-label { margin: 18px 0 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li { background: var(--onyx); border: 1px solid var(--jet); border-radius: 8px; padding: 5px 12px; color: var(--light-gray); font-size: var(--fs-6); }
+ul.timeline-text { list-style: disc; padding-left: 18px; margin-top: 6px; }
+ul.timeline-text li { display: list-item; list-style: disc; }
+.project-item:focus-visible { outline: 2px solid var(--orange-yellow-crayola); border-radius: 16px; }
